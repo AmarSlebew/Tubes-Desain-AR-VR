@@ -1,0 +1,25 @@
+# --- Unity Ignore (Updated for Subfolder) ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Us]er[Ss]ettings/
+MemoryCaptures/
+
+# --- IDE ---
+*.csproj
+*.sln
+.vs/
+.idea/
+.vscode/
+
+# --- File Besar / Sampah OS ---
+.DS_Store
+Thumbs.db
+*.tgz
+*.tar.gz
+*.apk
+*.aab
+*.unitypackage
